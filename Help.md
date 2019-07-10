@@ -12,6 +12,6 @@ You must run scripts as root
 Common Issues include:
 
 Not being able to connect and activate the server.  
-This may be mongodb related?
+This may be mongodb related? in server settings press green button to add provider to service.  CLick apply appears to do nothing.  Go back to dash and connect should now work.  THen press activate - enter you key. 
 
 
