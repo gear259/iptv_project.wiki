@@ -9,14 +9,15 @@ The server can be installed on a clean version of Ubuntu 18 on a VPS or Virtual 
 
 You must run scripts as root
 
+Start your server from shell login directory `./iptv_project/iptv_admin/server.py`
+for new channel output url add http://localhost:8000/master.m3u8
+change 'localhost'to your public address
+
+Make sure the following ports are opened to outside world:  4000, 5000, 6000, 7000, 8000, 6317 and port 8080 with caution (this is your admin port)
+
 Common Issues include:
 
 Not being able to connect and activate the server.  
 This may be mongodb related? in server settings press green button to add provider to service.  CLick apply appears to do nothing.  Go back to dash and connect should now work.  THen press activate - enter you key. 
 
 
-Start your server from shell login directory `./iptv_project/iptv_admin/server.py`
-for new channel output url add http://localhost:8000/master.m3u8
-change 'localhost'to your public address
-
-Make sure the following ports are opened to outside world:  4000, 5000, 6000, 7000, 8000, 6317 and port 8080 with caution (this is your admin port)
