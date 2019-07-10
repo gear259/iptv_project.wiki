@@ -14,4 +14,4 @@ vods_host=fastogt.com:6317 vods server host and port
 ttl_files=3600 time to clean up old vods files, to save disk space
 
 
-Administration URL port (default 8080) nano iptv_admin/app/config/config.py
+Administration URL port (default 8080) `nano iptv_admin/app/config/config.py`
