@@ -15,6 +15,10 @@ change 'localhost'to your public address
 
 Make sure the following ports are opened to outside world:  4000, 5000, 6000, 7000, 8000, 6317 and port 8080 with caution (this is your admin port)
 
+If you have used this script your key is stored in iptv_project/key.txt
+
+example: 285cb6fda1b869029e44d000daa9fe660daf674e6ca79842b2e54f727563bced
+
 Common Issues include:
 
 Not being able to connect and activate the server.  
