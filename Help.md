@@ -19,4 +19,4 @@ Start your server from shell login directory `./iptv_project/iptv_admin/server.p
 for new channel output url add http://localhost:8000/master.m3u8
 change 'localhost'to your public address
 
-make sure the following ports are opened to outside world:  4000, 5000, 6000, 7000, 8000, 6317
+Make sure the following ports are opened to outside world:  4000, 5000, 6000, 7000, 8000, 6317 and port 8080 with caution (this is your admin port)
